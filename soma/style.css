@@ -7,12 +7,18 @@
 
 .divConsole {
     background-color: aqua;
-    width: 750px;
-    height: 750px;
+    width: 375px;
+    height: 375px;
     font-family: Arial;
     margin: 20px;
     padding: 20px;
 
 
 }
+
+.divAgrupamento {
+    display:flex;
+    gap: 10px;
+}
+
 

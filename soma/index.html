@@ -7,22 +7,59 @@
   </head>
    <body class = "body"> 
 
-    <h1>Sistema colorido complexo que soma 2 numeros </h1>
+    <h1>Sistema simples que realiza operacoes com 2 numeros, escolha o seu console e divirta-se!</h1>
     <p>Este sistema tem como objetivo praticar a integraçao de Javascript, CSS e HTML.</p>
+    <p>Neste primeira versão estarão disponíveis as 4 operações básicas: Soma, Subtração, Multiplicação e divisão, com o bônus da troca de cor do console correspondente à operação após a execução.</p>
 
     <p>A intenção é receber dois numeros do usuário e usar um codigo javascript para fazer e soma e retornar o resultado através da alteraçao do index.html</p>
-    <div class = "divConsole"> 
-     <h1>Console:  </h1>
-     <p>Digite o primeiro número</p>
-     <input type="number" id="num1">
-     <p>Digite o segundo número</p>
-     <input type="number" id="num2"></br><br>
-     <button onclick="soma()">Somar</button>
-     <p>Ao clicar no botão a cor do console irá mudar (se deus quiser) </p>
-     <p id="resultado"></p>
-     <button onclick = "reiniciar()">Reiniciar</button>
-   </div>
+    <p>Agradecimentos: Copilot e ChatGpt</p>
+    
+    <div id = "divAgrupamento" class = "divAgrupamento">
+        <div id = "divsoma" class = "divConsole"> 
+        <h1>Console soma:  </h1>
+        <p>Digite o primeiro número</p>
+        <input type="number" id="num1">
+        <p>Digite o segundo número</p>
+        <input type = "number" id="num2"></br><br>
+        <button onclick="soma()">Somar</button>
+        <p id="resultadosoma"></p>
+        <button onclick = "reiniciar('soma')">Reiniciar</button>
+      </div>
+    
+      <div id="divsubtracao" class = "divConsole"> 
+        <h2>Console subtração: </h2>
+        <p>Digite o primeiro número</p>
+        <input type = "number" id="num3" placeholder="Numero 1"><br><br>
+        <input type = "number" id="num4" placeholder = "Número 2"><br><br>
+        <button onclick = "subtrair()">Subtrair</button>
+        <p id = "resultadosubtracao"></p> 
+        <button onclick = "reiniciar('subtrair')">Reiniciar</button>
+      </div>
 
+    <div id ="divmultiplicacao" class = "divConsole">
+        <h3>Console multiplicação</h3>
+        <p>Digite o primeiro número</p>
+        <input type = "number" id= "num5"> <br><br>
+        <p>Digite o segundo número</p>
+        <input type = "number" id = "num6"><br><br>
+        <p id ="resultadomultiplicacao"></p>
+        <button onclick= "multiplicar()">Multiplicar</button>
+        <button onclick="reiniciar('multiplicar')">Reiniciar</button>
+    </div>
+
+    <div id="divdivisao" class = "divConsole">
+      <h4>Console divisão: </h4>
+      <p>Digite o primeiro número</p>
+      <input type = "number" id = "num7"> <br> <br>
+      <p>Digite o segundo número</p>
+      <input type = "number" id = "num8">
+      <p id = "resultadodivisao"></p>
+      <button onclick = "dividir()">Dividir</button>
+      <button onclick = "reiniciar('dividir')">Reiniciar</button>
+    </div>
+
+  </div>
+  
   </body>
 
 
